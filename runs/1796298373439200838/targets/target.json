@@ -1,0 +1,29 @@
+{
+  "object": "blue block",
+  "frame_id": "world",
+  "point_type": "visible_top_surface_center",
+  "camera_xyz_m": [
+    0.04946435436737802,
+    0.02506692339433107,
+    0.22300000488758087
+  ],
+  "world_xyz_m": [
+    0.3675594324162055,
+    0.001629153211722599,
+    -0.1358763832310336
+  ],
+  "world_xyz_mm": [
+    367.5594324162055,
+    1.629153211722599,
+    -135.8763832310336
+  ],
+  "pixel": [
+    464,
+    314
+  ],
+  "valid_depth_points": 8620,
+  "timestamp": 1796298054.2691123,
+  "frozen": true,
+  "tracking_required": false,
+  "execution_authorized": false
+}

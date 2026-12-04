@@ -1,0 +1,51 @@
+{
+  "operation": "gripper_only_open_50_to_60mm",
+  "operator_confirmed_start_gap_approx_m": 0.05,
+  "goal_joint_m": 0.009,
+  "action_status": 4,
+  "reached_goal": true,
+  "stalled": false,
+  "before_joints": {
+    "arm_joint1": 0.001533980787678857,
+    "arm_joint2": -0.1856116753343695,
+    "arm_joint4": 0.15339807878835732,
+    "arm_joint3": -1.3989904785519116,
+    "arm_gripper_left_joint": 0.003990019960077147,
+    "arm_gripper_right_joint": 0.003990019960077147
+  },
+  "after_joints": {
+    "arm_joint1": 0.001533980787678857,
+    "arm_joint2": -0.1856116753343695,
+    "arm_joint4": 0.15339807878835732,
+    "arm_joint3": -1.3989904785519116,
+    "arm_gripper_left_joint": 0.008999999999997302,
+    "arm_gripper_right_joint": 0.008999999999997302
+  },
+  "before_motor": {
+    "Present Position": 0.9648739155798616,
+    "Present Velocity": 0.0,
+    "Present Current": 0.0,
+    "Torque Enable": 1.0,
+    "Present Input Voltage": 12.200000000000001
+  },
+  "after_motor": {
+    "Present Position": 1.3499030933391571,
+    "Present Velocity": 0.0,
+    "Present Current": 0.0,
+    "Torque Enable": 1.0,
+    "Present Input Voltage": 12.100000000000001
+  },
+  "worker_opening_check": {
+    "measured_fingers": [
+      0.008999999999997302,
+      0.008999999999997302
+    ],
+    "gap_m": 0.059999999999994606,
+    "closed_by_m": [
+      -0.005009980039920155,
+      -0.005009980039920155
+    ],
+    "expected_visual_closing_width_m": 0.04
+  },
+  "arm_motion_command_sent": false
+}
