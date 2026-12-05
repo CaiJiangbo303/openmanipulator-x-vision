@@ -1,0 +1,1 @@
+v1_prepare.sh: line 42: nvidia-smi: command not found

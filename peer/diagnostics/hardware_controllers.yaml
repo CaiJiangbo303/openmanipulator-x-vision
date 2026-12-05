@@ -1,0 +1,43 @@
+arm_controller:
+  ros__parameters:
+    action_monitor_rate: 20.0
+    allow_integration_in_goal_trajectories: true
+    allow_partial_joints_goal: false
+    command_interfaces:
+    - position
+    constraints:
+      goal_time: 0.0
+      stopped_velocity_tolerance: 0.01
+    interface_name: position
+    joints:
+    - joint1
+    - joint2
+    - joint3
+    - joint4
+    open_loop_control: true
+    state_interfaces:
+    - position
+    - velocity
+    state_publish_rate: 200.0
+controller_manager:
+  ros__parameters:
+    arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    gripper_controller:
+      type: position_controllers/GripperActionController
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    update_rate: 50
+    use_sim_time: false
+gripper_controller:
+  ros__parameters:
+    allow_stalling: true
+    command_interfaces:
+    - position
+    goal_tolerance: 0.001
+    joint: gripper_left_joint
+    max_effort: 0.0
+    stall_timeout: 1.0
+    stall_velocity_threshold: 0.001
+    state_interfaces:
+    - position

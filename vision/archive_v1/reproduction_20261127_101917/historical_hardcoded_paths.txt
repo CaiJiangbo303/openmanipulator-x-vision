@@ -1,0 +1,21 @@
+4482430af799c5be33ad814e77f62d0700bbf34a:clear_all.sh:5:ROOT="$HOME/openmanipulator-x-vision"
+4482430af799c5be33ad814e77f62d0700bbf34a:restart_all.sh:5:ROOT="$HOME/openmanipulator-x-vision"
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/01_sim.sh:2:cd ~/openmanipulator-x-vision/vision_ws
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/02_detector.sh:2:cd ~/openmanipulator-x-vision/vision_ws
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/03_tracker.sh:2:cd ~/openmanipulator-x-vision/vision_ws
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/04_sam2.sh:2:cd ~/openmanipulator-x-vision
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/05_localizer.sh:2:cd ~/openmanipulator-x-vision/vision_ws
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/06_self_filter.sh:2:cd ~/openmanipulator-x-vision/vision_ws
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/07_state.sh:2:cd ~/openmanipulator-x-vision/vision_ws
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/08_predictor.sh:2:cd ~/openmanipulator-x-vision/vision_ws
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/09_feasible.sh:2:cd ~/openmanipulator-x-vision/vision_ws
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/10_selector.sh:2:cd ~/openmanipulator-x-vision/vision_ws
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/11_bridge.sh:2:cd ~/openmanipulator-x-vision/vision_ws
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/12_monitor.sh:2:cd ~/openmanipulator-x-vision/vision_ws
+4482430af799c5be33ad814e77f62d0700bbf34a:run_nodes/calibrate_camera_world.py:35:SAVE_FILE = Path.home() / 'openmanipulator-x-vision' / \
+4482430af799c5be33ad814e77f62d0700bbf34a:start_mode.sh:5:ROOT="$HOME/openmanipulator-x-vision"
+4482430af799c5be33ad814e77f62d0700bbf34a:start_real_tracking.sh:5:source ~/openmanipulator-x-vision/real_hw_ws/install/setup.bash
+4482430af799c5be33ad814e77f62d0700bbf34a:start_real_tracking.sh:6:source ~/openmanipulator-x-vision/vision_ws/install/setup.bash
+4482430af799c5be33ad814e77f62d0700bbf34a:start_real_tracking.sh:11:cd ~/openmanipulator-x-vision
+4482430af799c5be33ad814e77f62d0700bbf34a:vision_ws/src/object_segmenter/object_segmenter/launcher.py:10:        / 'openmanipulator-x-vision'
+4482430af799c5be33ad814e77f62d0700bbf34a:vision_ws/src/object_segmenter/object_segmenter/segmenter_node.py:34:            / 'openmanipulator-x-vision'

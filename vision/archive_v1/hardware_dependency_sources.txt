@@ -1,0 +1,2 @@
+/home/bo/openmanipulator-x-vision-v1/real_hw_ws/src/dynamixel_interfaces <- /home/bo/manipulator-x/openmanipulator_ws/src/dynamixel_interfaces
+/home/bo/openmanipulator-x-vision-v1/real_hw_ws/src/open_manipulator_x_description <- /home/bo/manipulator-x/openmanipulator_ws/src/open_manipulator/open_manipulator_x_description

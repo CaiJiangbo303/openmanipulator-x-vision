@@ -1,0 +1,48 @@
+{
+  "rows": {
+    "11": {
+      "raw": 2080,
+      "torque": 0,
+      "fault": 0,
+      "drive": 0,
+      "mode": 3,
+      "goal": 2080
+    },
+    "12": {
+      "raw": 1940,
+      "torque": 0,
+      "fault": 0,
+      "drive": 0,
+      "mode": 3,
+      "goal": 1940
+    },
+    "13": {
+      "raw": 1140,
+      "torque": 0,
+      "fault": 0,
+      "drive": 0,
+      "mode": 3,
+      "goal": 1140
+    },
+    "14": {
+      "raw": 2186,
+      "torque": 0,
+      "fault": 0,
+      "drive": 0,
+      "mode": 3,
+      "goal": 2186
+    },
+    "15": {
+      "raw": 2679,
+      "torque": 0,
+      "fault": 0,
+      "drive": 1,
+      "mode": 5,
+      "goal": 2679
+    }
+  },
+  "gripper_current": 1193,
+  "gripper_velocity": 0,
+  "gripper_acceleration": 0,
+  "gripper_watchdog": 0
+}

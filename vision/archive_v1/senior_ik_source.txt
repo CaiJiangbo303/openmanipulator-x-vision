@@ -1,0 +1,4 @@
+Source: /home/bo/manipulator-x/grasp_ws/src/manipulator_grasp/manipulator_grasp
+Local: /home/bo/openmanipulator-x-vision-v1/third_party/senior_ik/manipulator_grasp
+Copy verified byte-for-byte.
+Historical source hash: unverified.

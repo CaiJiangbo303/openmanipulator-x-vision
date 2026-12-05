@@ -1,0 +1,3 @@
+vision_ws/yolo11s.pt -> archive_v1/models/yolo11s.pt (19313732 bytes)
+third_party/sam2/checkpoints/sam2.1_hiera_small.pt -> archive_v1/models/sam2.1_hiera_small.pt (184416285 bytes)
+camera_world_calibration_points.csv: recovered from V1 Git commit

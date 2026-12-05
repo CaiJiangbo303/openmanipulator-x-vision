@@ -1,0 +1,4 @@
+# V1 local reproduction
+Historical baseline: 4482430, Domain 189, Python 3.10.12, torch 2.14.1+cu130, Ultralytics 8.4.208, ONNX Runtime 1.23.2, YOLO11s + SAM2.1 Hiera Small.
+The package inventory and SAM2 checkout in this directory are current snapshots, not historical dependency locks. Model sizes match historical records; original model hashes remain unknown. The shared OS/ROS and senior IK repository remain external dependencies.
+Original scripts are retained; do not run them directly in the isolated checkout because of hard-coded paths and global cleanup. Use v1_runtime/v1_shell.sh to enter the new environment, then v1_runtime/vision.sh for the camera-only acceptance. No physical hardware activation or arm trajectories have been executed. Full V1 physical tracking is not yet validated. Calibration identity is documented in calibration_check.txt and physical accuracy must be revalidated after remounting.

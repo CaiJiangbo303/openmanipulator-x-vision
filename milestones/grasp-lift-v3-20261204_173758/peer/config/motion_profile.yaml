@@ -1,0 +1,4 @@
+transit: 0.16
+approach: 0.15
+return: 0.2
+acceleration: 0.25

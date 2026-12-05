@@ -1,0 +1,3 @@
+source=/home/bo/openmanipulator-x-vision-v1/archive_v1/models/yolo11s.pt; historical size=19313732; byte identity to source verified; original historical SHA unavailable
+source=/home/bo/openmanipulator-x-vision-v1/archive_v1/models/sam2.1_hiera_small.pt; historical size=184416285; byte identity to source verified; original historical SHA unavailable
+CSV: exact V1 Git blob

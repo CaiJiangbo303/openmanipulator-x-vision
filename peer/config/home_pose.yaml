@@ -1,0 +1,26 @@
+home_pose:
+  name: fixed_grasp_home
+  frame_id: world
+  end_effector_link: end_effector_link
+
+  joint_names:
+    - joint1
+    - joint2
+    - joint3
+    - joint4
+
+  joint_positions:
+    - 0.05215534678790501
+    - -0.8145437983674824
+    - 0.8498253564884384
+    - -0.03681553890946221
+
+  tcp_position:
+    x: 0.185
+    y: -0.009
+    z: -0.178
+
+  return_home_on_task_start: true
+
+  velocity_scaling: 0.01
+  acceleration_scaling: 0.01

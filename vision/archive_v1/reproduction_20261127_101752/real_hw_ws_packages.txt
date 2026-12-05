@@ -1,0 +1,2 @@
+dynamixel_hardware_interface	src/dynamixel_hardware_interface	(ros.ament_cmake)
+open_manipulator_x_bringup	src/open_manipulator_x_bringup	(ros.ament_cmake)

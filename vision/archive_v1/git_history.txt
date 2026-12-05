@@ -1,0 +1,30 @@
+4482430 feat(hardware): integrate real OpenManipulator-X hardware workspace
+60baf7d feat(tracking): add experimental real-time visual tracking executor
+05734bc feat(calibration): integrate real camera-world calibration and TF
+1824acf feat(realsense): upgrade real RGB-D pipeline to 30 FPS
+b66f6bd fix(state-manager): separate receipt time from source timestamps
+a7436bd feat(viewer): visualize Fast3D and Mask3D coordinates
+b1622d5 fix(realsense): stabilize RGB-D and SAM2 mask transport
+582b287 feat(perception): stabilize Fast3D localization and SAM2 processing
+ab6b441 perf: skip unused SAM2 debug image generation
+1ee9ece feat: fuse fast and precise 3D object states
+658cb87 feat: extend object state provenance and freshness metadata
+db3af48 feat: add timestamp-cached fast 3D localization
+795d8c3 feat: add RealSense fast 3D localization config
+12c4851 feat: harden fast 3D localizer for RealSense depth
+71ba026 feat: add unified perception mode launcher
+4c01453 feat: prepare RGB-D localization for RealSense
+7b23f5a feat: validate real RGB perception and harden object tracking
+470e9fa chore: ignore runtime stack artifacts
+2f626b7 feat: harden grasp target lock and stack lifecycle
+e2a6229 fix: make self filter exact-TF synchronization reliable
+227355b feat: add robot self-geometry filter
+b446dc6 feat: add dynamic grasp target selector
+ae9dc81 fix: improve real-time 4DOF feasibility synchronization
+97a3efc fix: make color debug detector robust to camera viewpoint changes
+717bd30 feat: add real-time 4DOF target feasibility solver
+2cb5ad7 feat: add latency-aware object motion prediction
+de29162 feat: add object state manager with velocity estimation
+5c563af feat: add tracking SAM2 segmentation and mask-based 3D localization
+0e44e61 feat: add RGB-D perception and vision simulation pipeline
+544551c Initial vision workspace

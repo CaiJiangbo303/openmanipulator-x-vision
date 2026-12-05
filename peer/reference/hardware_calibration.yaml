@@ -1,0 +1,78 @@
+status: operator_closed_and_open_endpoints_measured_20261129
+measurement:
+  motor_id: 15
+  model_gap_at_joint_zero_m: 0.042
+  maximum_inner_gap_m: 0.06
+  maximum_present_position_raw_signed: 2928
+  maximum_encoder_radians: 1.3499030933393643
+  closed_inner_gap_m: 0.0
+  closed_present_position_raw_signed: 1425
+  closed_encoder_radians: -0.9556700308527545
+  closed_endpoint_measured: true
+  intermediate_inner_gap_m_approx: 0.05
+  intermediate_present_position_raw_signed: 2677
+  intermediate_operator_confirmed: true
+  closed_evidence: validation/gripper_recalibration_20261129_closed.json
+  open_evidence: validation/gripper_recalibration_20261129_open.json
+method: 'Linear interpolation between operator-confirmed closed 0mm at raw 1425
+  and manually opened 60mm at raw 2928. Increasing encoder position opens the
+  gripper. A commanded 50mm opening was approximately confirmed by the operator,
+  then reopening to 60mm passed the worker opening check without stalling.
+  No EEPROM changes; full-stroke nonlinearity not characterized.'
+hardware_parameters:
+  prismatic_min: -0.021
+  prismatic_max: 0.008999999999999998
+  revolute_min: -0.9556700308527545
+  revolute_max: 1.3499030933393643
+camera_extrinsics:
+  status: user_provided_calibration
+  source_frame: camera_color_optical_frame
+  runtime_optical_frame: camera_top_435_color_optical_frame
+  target_frame: world
+  world_frame_matches_runtime: true
+  same_camera_and_mount_confirmed: true
+  translation:
+  - 0.240490733
+  - 0.038758274
+  - 0.051950796
+  quaternion_xyzw:
+  - 0.679644886
+  - -0.648041068
+  - 0.226491795
+  - -0.258509323
+  convention: P_world = R * P_camera + t
+  automatic_grasp_readiness: true
+superseded_two_point_estimate:
+  status: invalid_for_current_encoder_and_physical_opening
+  maximum_present_position_raw_signed: -962
+  second_point_present_position_raw_signed: 35
+  hardware_parameters:
+    prismatic_min: -0.006000000000000002
+    prismatic_max: 0.008999999999999998
+    revolute_min: -3.087903326013796
+    revolute_max: -4.61728217153578
+superseded_one_point_estimate:
+  status: operator_one_point_estimate_not_full_calibration
+  measurement:
+    gripper_inner_gap_m: 0.065
+    motor_id: 15
+    present_position_raw: 447
+    encoder_radians: -2.4559032414049113
+    model_gap_at_joint_zero_m: 0.042
+  method: Existing official linear slope retained; intercept estimated from operator
+    approximate 65 mm measurement. No EEPROM writes. Endpoints and slope not physically
+    validated.
+  hardware_parameters:
+    prismatic_min: -0.01
+    prismatic_max: 0.019
+    revolute_min: -0.6469377241635318
+    revolute_max: -3.086937724163532
+gripper_runtime:
+  minimum_gap_m: 0.0
+  minimum_joint_m: -0.021
+  maximum_gap_m: 0.06
+  opening_joint_m: 0.008999999999999998
+  goal_current_raw: 50
+  goal_current_approx_mA: 134.5
+  profile_velocity: 10
+  profile_acceleration: 5

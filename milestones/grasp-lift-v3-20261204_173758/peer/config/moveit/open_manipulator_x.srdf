@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="open_manipulator_x">
+    
+    
+    
+    
+    
+    <group name="arm">
+        <chain base_link="link1" tip_link="end_effector_link" /></group>
+    <group name="gripper">
+        <joint name="gripper_left_joint" />
+        <joint name="gripper_right_joint" />
+    </group>
+    
+    
+    <end_effector name="end_effector_link" parent_link="end_effector_link" group="gripper" />
+    
+    <passive_joint name="gripper_right_joint" />
+    
+    <disable_collisions link1="gripper_left_link" link2="link5" reason="Adjacent" />
+    <disable_collisions link1="gripper_right_link" link2="link5" reason="Adjacent" />
+    <disable_collisions link1="link1" link2="link2" reason="Adjacent" />
+    <disable_collisions link1="link2" link2="link3" reason="Adjacent" />
+    <disable_collisions link1="link3" link2="link4" reason="Adjacent" />
+    <disable_collisions link1="link4" link2="link5" reason="Adjacent" />
+</robot>
