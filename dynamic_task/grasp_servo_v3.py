@@ -39,7 +39,7 @@ class GraspServo(TaskTracker):
         topic = "/object_localizer/detections_3d_mask"
 
         for sub in list(self.subscriptions):
-            if sub.topic_name == topic:
+            if sub.topic_name in (topic,"/dynamic_grasp/surface_track_test"):
                 self.destroy_subscription(sub)
 
         self.track_sub = self.create_subscription(
